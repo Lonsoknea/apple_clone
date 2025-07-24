@@ -1,0 +1,57 @@
+
+.header{
+    display: flex;
+    gap: 12px;
+    background: #ffffffcc;
+}
+
+.navContent{
+    display: none;
+}
+
+.navContent a{
+    color: black;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+.navLinks{
+    display: flex;
+    gap: 24px;
+}
+
+.navLinks img {
+  width: 24px;
+  height: 24px;
+}
+
+.nav {
+  width: 100px;
+  display: flex;
+  justify-content: flex-end; 
+  padding: 10px 20px;
+  margin-left: auto;
+}
+
+@media (min-width: 850px){
+
+     .header {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-self: center;
+        gap: 16px;
+    }
+
+    .navContent{
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 16px ;
+    }
+    .nav {
+        margin-left: 32px;
+        margin-right: 8px;
+    }
+}
