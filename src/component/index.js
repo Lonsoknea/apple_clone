@@ -1,4 +1,5 @@
 import "../component/test/test.js"
 import "../component/header/header.js"
 import "../component/base-button/base-button.js"
-import "../component/banner-card/banner-card.js"
+import "./banner-card/banner-top-card.js"
+import "./banner-card/banner-btt-card.js"
