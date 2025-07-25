@@ -10,13 +10,16 @@ background-color: #007bff;
 color: white;
 }
 .secondary {
-  background-color: white;
+  background-color: #ffffffcc;
   color: #007bff;           
   border: 1px solid #007bff; 
 }
 
 .danger {
-background-color: white;
+background-color: #ffffffcc;
   color: #1D1D1F;            
   border: 1px solid #1D1D1F;
 }
+
+
+
