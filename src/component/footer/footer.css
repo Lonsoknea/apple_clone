@@ -1,0 +1,50 @@
+.footer-text {
+    padding: 0 22px;
+    font-size: 12px;
+    color: #626262cc;
+    min-width: 300px;
+}
+
+/* dropdown style */
+.dropdown-content {
+    font-size: 14px;
+    padding: 0 22px;
+    color: black;
+    position: relative;
+    display: inline-block;
+}
+
+.navContent-footer a {
+    font-size: 12px;
+    color: #626262cc;
+    text-decoration: none;
+    display: none;
+    flex-direction: column;
+    text-align: start;
+    margin-top: 6px;
+}
+
+.navContent-footer.open a {
+    display: flex;
+}
+
+.footer-bottom{
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 30px;
+}
+
+@media (min-width: 850px) {
+    .footer-text {
+        padding: 0 150px;
+    }
+    .navContent-footer a {
+        display: flex;
+    }
+    .footer-bottom{
+        flex-direction: row;
+        max-width: 1280px;
+        justify-content: space-between;
+        padding: 0 150px;
+    }
+}
