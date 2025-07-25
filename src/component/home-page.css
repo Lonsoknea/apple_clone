@@ -1,0 +1,36 @@
+body{
+  background: #ffffff;
+  margin: 0;
+  padding: 0;
+}
+.banner-card-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem; 
+  padding: 0;
+}
+
+.two-banner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch;
+  gap: 1rem;
+  padding: 0.5rem;
+  width: 100%;
+  min-width: 300px;
+}
+
+.two-banner banner-card-top {
+  flex: 1 1 40%; 
+  min-width: 300px;
+}
+
+.two-banner banner-card-btt {
+  flex: 1 1 40%; 
+  min-width: 300px;
+}
+.two-banner img {
+  width: 100%;
+  height: 400px;
+}
