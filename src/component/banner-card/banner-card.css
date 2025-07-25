@@ -1,0 +1,39 @@
+.banner {
+padding: 80px 20px;
+background: #f5f5f7;
+color: #1d1d1f;
+font-size: 12px;
+}
+
+.banner .title {
+font-size: 48px;
+font-weight: 600;
+margin: 0 0 10px;
+}
+
+.banner .subtitle {
+font-size: 24px;
+color: #6e6e73;
+margin-bottom: 30px;
+}
+
+.button-group-banner {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 16px;
+    margin: 8px;
+}
+
+.banner-content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.banner-img {
+max-width: 100%;
+height: auto;
+margin-bottom: 30px;
+}
