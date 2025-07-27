@@ -55,5 +55,4 @@ class DropDown extends BaseComponent {
         });
     }
 }
-
 customElements.define('dropdown-footer', DropDown);
