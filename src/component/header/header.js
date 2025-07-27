@@ -46,7 +46,9 @@ class Header extends BaseComponent {
                 <div class="navLinks">
                     <img src="/src/assets/icon/search.png" alt="search" style="width: 22px; height: 22px;" />
                     <img src="/src/assets/icon/cart.png" alt="cart"/>
-                    <img src="/src/assets/icon/hamburger.png" alt="hamburger"/>
+                    <div class="menu">
+                        <img src="/src/assets/icon/hamburger.png" alt="hamburger"/>
+                    </div>
                 </div>
             </div>
         </div>
