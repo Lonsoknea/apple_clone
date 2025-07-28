@@ -1,0 +1,33 @@
+/* .slide-scroll-class{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+
+}
+
+.slide-scroll{
+    display: flex;
+    flex-direction: row;
+    scroll-behavior: smooth;
+} */
+
+.slide-scroll {
+    overflow-x: auto;
+    white-space: nowrap;
+    scroll-behavior: smooth;
+    padding: 10px;
+    border: 1px solid #ccc;
+}
+
+.slide-scroll-class {
+    display: flex;
+    gap: 10px;
+}
+
+.slide-scroll-class img {
+    width: 200px;
+    height: auto;
+    flex-shrink: 0;
+    border-radius: 8px;
+    background-color: #f0f0f0;
+}

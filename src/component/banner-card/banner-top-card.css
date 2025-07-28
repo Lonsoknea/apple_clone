@@ -1,6 +1,6 @@
 .banner {
   font-size: 12px;
-  min-width: 320px;
+  min-width: 300px;
   padding: 16px;
 }
 
@@ -20,7 +20,7 @@
   justify-content: center;
   gap: 16px;
   margin: 8px 0 24px 0;
-  min-width: 100px;
+  min-width: 80px;
 }
 
 .banner-content {
