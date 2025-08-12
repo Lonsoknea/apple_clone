@@ -2,7 +2,7 @@
 
 import { BaseComponent } from "../base-class/base-class";
 
-class SlideScroll extends BaseComponent {
+class BannerCard extends BaseComponent {
     static get observedAttributes(){
         return ["img","title","paragrab","btn1","t_btn1","btn2","t_btn2","position","p_color"]
     }
@@ -38,4 +38,4 @@ class SlideScroll extends BaseComponent {
 
 }
 
-customElements.define("banner-card-bg", SlideScroll);
+customElements.define("banner-card-bg", BannerCard);

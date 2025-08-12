@@ -1,8 +1,6 @@
 import "../component/test/test.js"
 import "../component/header/header.js"
 import "../component/base-button/base-button.js"
-import "./banner-card/banner-top-card.js"
-import "./banner-card/banner-btt-card.js"
 import "./footer/footer.js"
 import "./footer/dropdown.js"
 import "./slide-scroll/slide-scroll.js"
