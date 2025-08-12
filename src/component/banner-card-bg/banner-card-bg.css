@@ -1,0 +1,52 @@
+.hero-banner {
+    position: relative;
+    width: 100vw;      
+    background-image: var(--bg-img);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: calc(90vw * 9 / 16); 
+    max-height: 800px;
+    min-width: 300px;
+    min-height: 330px;
+    display: flex;
+    flex-direction: column;       
+    justify-content: flex-start; 
+    padding-top: 2%;              
+}
+
+.container {
+    position: absolute;
+    width: 50%;
+    margin: 0 auto;
+    text-align: center;    
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+}
+
+h1 {
+    font-size: clamp(16px, 5vw, 60px);
+    margin: 0;
+}
+p{
+    font-size: clamp(10px, 2vw, 25px);
+    margin: 0;
+}
+.g_btn {
+  display: flex;
+  gap: 0.5rem; 
+  justify-content: center; 
+
+}
+.container-top {
+  top: 5%;  
+  bottom: auto;
+  left: 25%;
+}
+.container-bottom {
+  bottom: 5%; 
+  top: auto;
+  left: 25%;
+}
+

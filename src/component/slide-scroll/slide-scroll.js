@@ -1,24 +1,27 @@
+
+
 import { BaseComponent } from "../base-class/base-class";
 
 class SlideScroll extends BaseComponent {
-
-    render(){
-        this.innerHTML =`
+    render() {
+        this.innerHTML = `
         <div class="slide-scroll">
-            <div class="slide-scroll-class">
-                <img src="/src/assets/img/s1.jpg" alt="slide"/>
-                <img src="/src/assets/img/s2.jpg" alt="slide"/>
-                <img src="/src/assets/img/s3.jpg" alt="slide"/>
-                <img src="/src/assets/img/s4.jpg" alt="slide"/>
-                <img src="/src/assets/img/s5.jpg" alt="slide"/>
-                <img src="/src/assets/img/s6.jpg" alt="slide"/>
-                <img src="/src/assets/img/s7.jpg" alt="slide"/>
-                <img src="/src/assets/img/s8.jpg" alt="slide"/>
-                <img src="/src/assets/img/s9.jpg" alt="slide"/>
-                <img src="/src/assets/img/s10.jpg" alt="slide"/>
+            <div class="next-btn" id="back-btn">
+                <img src="/src/assets/icon/back.png" alt="back"/>
+            </div>
+
+            <div class="slide-scroll-class" id="scroll-container">
+                ${[...Array(10)].map((_, i) => `
+                    <img src="/src/assets/img/s${i + 1}.jpg" alt="slide"/>
+                `).join('')}
+            </div>
+
+            <div class="next-btn" id="next-btn">
+                <img src="/src/assets/icon/next.png" alt="next"/>
             </div>
         </div>
         `;
     }
 }
-customElements.define('slide-scroll',SlideScroll);
+
+customElements.define("slide-scroll", SlideScroll);

@@ -1,33 +1,39 @@
-/* .slide-scroll-class{
-    display: flex;
-    flex-direction: row;
-    width: 100%;
-
-}
-
-.slide-scroll{
-    display: flex;
-    flex-direction: row;
-    scroll-behavior: smooth;
-} */
 
 .slide-scroll {
     overflow-x: auto;
     white-space: nowrap;
     scroll-behavior: smooth;
-    padding: 10px;
-    border: 1px solid #ccc;
+    min-width: 300px;
+    display: flex;
+    flex-direction: row;
+ 
 }
 
 .slide-scroll-class {
     display: flex;
-    gap: 10px;
+    gap: 16px;
 }
 
 .slide-scroll-class img {
-    width: 200px;
+    width: 274px;
     height: auto;
     flex-shrink: 0;
     border-radius: 8px;
     background-color: #f0f0f0;
+}
+
+@media (min-width: 850px) {
+    .slide-scroll-class img {
+        width: 589px;
+        height: 468px;
+    }
+}
+
+.next-btn img{
+    width: 50px;
+}
+.next-btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }

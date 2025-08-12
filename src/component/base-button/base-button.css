@@ -1,17 +1,27 @@
+
 .btn {
+  width: clamp(30px, 10vw, 150px);
+  height: clamp(20px, 2vw, 50px);
+  font-size: clamp(5px, 1vw, 16px);
   padding: 10px 16px;
   border: none;
-  font-size: 14px;
   border-radius: 50px;
-  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  white-space: nowrap;
 }
-.primary {
+
+.btn.primary {
   background-color: #007bff;
   color: white;
 }
-.secondary {
-  color: #007bff;           
-  border: 1px solid #007bff; 
+
+.btn.secondary {
+  background-color: transparent;
+  color: #007bff;
+  border: 1px solid #007bff;
 }
 
 .danger {
@@ -19,6 +29,3 @@
   color: #1D1D1F;            
   border: 1px solid #1D1D1F;
 }
-
-
-
