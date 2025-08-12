@@ -8,7 +8,7 @@
     <script type="module" src="/src/component/index.js"></script>
     <title>Apple</title>
   </head>
-  <body>
+  <!-- <body>
     <header-component></header-component>
     <div class="banner-card-content">
       <banner-card-top 
@@ -28,63 +28,104 @@
         link="#"
       ></banner-card-top>
     </div>
-    <div class="two-banner">
-      <banner-card-top 
-        title="iPad Pro" 
-        subtitle="Meet the iPhone 16 family."
-        button1="Learn more"
-        button2="Buy"
-        img="/src/assets/img/tb-black.jpg"
-        link="#"
-        theme="black"
-      ></banner-card-top>
-      <banner-card-btt 
-        title="Apple Intelligence" 
-        subtitle="Remove distractions from your photos with Clean Up."
-        button1="Watch in click"
-        button2="Learn more"
-        img="/src/assets/img/edit.png"
-        link="#"
-      ></banner-card-btt>
+    <div class="class-two-banner">
+      <div class="two-banner">
+        <banner-card-top 
+          title="iPad Pro" 
+          subtitle="Meet the iPhone 16 family."
+          button1="Learn more"
+          button2="Buy"
+          img="/src/assets/img/tb-black.jpg"
+          link="#"
+          theme="black"
+        ></banner-card-top>
+        <banner-card-btt 
+          title="Apple Intelligence" 
+          subtitle="Remove distractions from your photos with Clean Up."
+          button1="Watch in click"
+          button2="Learn more"
+          img="/src/assets/img/edit.png"
+          link="#"
+        ></banner-card-btt>
+      </div>
+      <div class="two-banner">
+        <banner-card-top 
+          title="Watch" 
+          subtitle="Thinstant classic."
+          button1="Learn more"
+          button2="Buy"
+          img="/src/assets/img/2watch.jpg"
+          link="#"
+        ></banner-card-top>
+        <banner-card-btt 
+          title="AirPods Pro 2" 
+          subtitle="Now with a Hearing Aid feature."
+          button1="Learn more"
+          button2="Buy"
+          img="/src/assets/img/air-pods.jpg"
+          link="#"
+          theme="black"
+        ></banner-card-btt>
+      </div>
+      <div class="two-banner">
+        <banner-card-top 
+          title="Apple Trade In" 
+          subtitle="Get $160-$600 in credit when you trade in iPhone 12 or higher."
+          button1="Get your estimate"
+          img="/src/assets/img/2-phone.jpg"
+          link="#"
+        ></banner-card-top>
+        <banner-card-top 
+          title="Card" 
+          subtitle="Get up to 3% Daily Cash back with every purchase."
+          button1="Learn more"
+          button2="Apply now"
+          img="/src/assets/img/cre-card.jpg"
+          link="#"
+        ></banner-card-top>
+      </div>
     </div>
-    <div class="two-banner">
-      <banner-card-top 
-        title="Watch" 
-        subtitle="Thinstant classic."
-        button1="Learn more"
-        button2="Buy"
-        img="/src/assets/img/2watch.jpg"
-        link="#"
-      ></banner-card-top>
-      <banner-card-btt 
-        title="AirPods Pro 2" 
-        subtitle="Now with a Hearing Aid feature."
-        button1="Learn more"
-        button2="Buy"
-        img="/src/assets/img/air-pods.jpg"
-        link="#"
-        theme="black"
-      ></banner-card-btt>
-    </div>
-     <div class="two-banner">
-      <banner-card-top 
-        title="Apple Trade In" 
-        subtitle="Get $160-$600 in credit when you trade in iPhone 12 or higher."
-        button1="Get your estimate"
-        img="/src/assets/img/2-phone.jpg"
-        link="#"
-      ></banner-card-top>
-      <banner-card-top 
-        title="Card" 
-        subtitle="Get up to 3% Daily Cash back with every purchase."
-        button1="Learn more"
-        button2="Apply now"
-        img="/src/assets/img/cre-card.jpg"
-        link="#"
-      ></banner-card-top>
-    </div>
+    <slide-scroll></slide-scroll>
     <div>
       <footer-component></footer-component>
     </div> 
+  </body> -->
+  
+  <body>
+    <header-component></header-component>
+    <banner-card-bg 
+      img="/src/assets/img/1.jpg"
+      title="iPhone"
+      paragrab="Meet the iPhone 16 family"
+      btn1="Learn more"
+      t_btn1="primary"
+      btn2="Shop"
+      t_btn2="secondary"
+      position="top"
+    ></banner-card-bg>
+    <banner-card-bg 
+      img="/src/assets/img/3e.png"
+      title="MacBook Air"
+      paragrab="Meet the iPhone 16 family"
+      btn1="Learn more"
+      t_btn1="primary"
+      btn2="Buy"
+      t_btn2="secondary"
+      position="top"
+    ></banner-card-bg>
+
+    <div class="two-banner">
+        <banner-card-bg 
+          img="/src/assets/img/tb-black.jpg"
+          title="iPad Pro"
+          paragrab="Meet the iPhone 16 family"
+          btn1="Learn more"
+          t_btn1="primary"
+          btn2="Buy"
+          t_btn2="secondary"
+          position="top"
+        ></banner-card-bg>
+      </div>
+    
   </body>
 </html>
