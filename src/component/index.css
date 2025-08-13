@@ -1,7 +1,8 @@
-@import url("./test/test.css"); 
+/* @import url("./test/test.css");  */
 @import url("./header/header.css"); 
 @import url("./base-button/base-button.css");
-@import url("./home-page.css");
+@import url("./wrap-container/home-page.css");
 @import url("./footer/footer.css");
 @import url("./slide-scroll/slide-scroll.css");
 @import url("./banner-card-bg/banner-card-bg.css");
+@import url("./wrap-container/home-page.css");

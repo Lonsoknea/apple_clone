@@ -1,7 +1,7 @@
-import "../component/test/test.js"
 import "../component/header/header.js"
 import "../component/base-button/base-button.js"
 import "./footer/footer.js"
 import "./footer/dropdown.js"
 import "./slide-scroll/slide-scroll.js"
 import "./banner-card-bg/banner-card-bg.js"
+import "./wrap-container/home-page.js"

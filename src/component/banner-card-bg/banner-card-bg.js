@@ -15,12 +15,12 @@ class BannerCard extends BaseComponent {
         const btn2 = this.getAttr("btn2",null);
         const t_btn2 = this.getAttr("t_btn2",null);
         const position = this.getAttr("position",null);
-        const p_color = this.getAttr("p_color",null);
+        const p_color = this.getAttr("p_color",null); 
         const posClass = position =="top" ? "container-top" : "container-bottom";
         this.innerHTML = `
             <section 
             class="hero-banner"
-            style="--bg-img: url('${img}')"
+            style="--bg-img: url('${img}') ; --text-color: ${p_color || 'inherit'}"
             >
             <div class="container ${posClass}">
                 ${title ? `<h1>${title}</h1>` : ""}
