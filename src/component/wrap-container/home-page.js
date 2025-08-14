@@ -105,4 +105,3 @@ class HomePage extends BaseComponent {
 }
 
 customElements.define('home-page', HomePage);
-

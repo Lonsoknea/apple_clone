@@ -1,34 +1,4 @@
 
-.slide-scroll {
-    overflow-x: auto;
-    white-space: nowrap;
-    scroll-behavior: smooth;
-    min-width: 300px;
-    display: flex;
-    flex-direction: row;
- 
-}
-
-.slide-scroll-class {
-    display: flex;
-    gap: 16px;
-}
-
-.slide-scroll-class img {
-    width: 274px;
-    height: auto;
-    flex-shrink: 0;
-    border-radius: 8px;
-    background-color: #f0f0f0;
-}
-
-@media (min-width: 850px) {
-    .slide-scroll-class img {
-        width: 589px;
-        height: 468px;
-    }
-}
-
 .next-btn img{
     width: 50px;
 }
@@ -36,4 +6,43 @@
     display: flex;
     justify-content: center;
     align-items: center;
+}
+.slide-scroll {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    overflow: hidden;
+    padding: 8px;
+}
+.next-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    padding: 8px;
+    cursor: pointer;
+    z-index: 2;
+}
+#back-btn { left: 10px; }
+#next-btn { right: 10px; }
+.slide-scroll-class {
+    display: flex;
+    transition: transform 0.6s ease;
+    gap: 20px;
+}
+.slide-item {
+    flex: 0 0 70%;
+    transition: transform 0.5s ease, opacity 0.5s ease;
+    opacity: 0.4;
+    transform: scale(0.9);
+}
+.slide-item.active {
+    opacity: 1;
+    transform: scale(1);
+}
+.slide-item img {
+    width: 100%;
+    border-radius: 10px;
+    object-fit: cover;
+    max-height: 500px;
 }

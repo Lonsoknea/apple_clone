@@ -75,3 +75,11 @@
   gap: 0.3rem;
   justify-content: center;
 }
+.twobanner banner-card-bg .g_btn button {
+  font-size: clamp(8px, 1vw, 12px);
+  height: clamp(15px, 2vw, 30px);
+  width: clamp(30px, 10vw, 100px);
+}
+.fbanner banner-card-bg .g_btn button {
+  min-width: 70px;   
+}
