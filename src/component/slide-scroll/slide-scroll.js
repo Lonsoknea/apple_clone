@@ -1,12 +1,9 @@
-
 import { BaseComponent } from "../base-class/base-class";
-
 class SlideScroll extends BaseComponent {
     connectedCallback() {
         this.render();
         this.initSlider();
     }
-
     render() {
         this.innerHTML = `
         <div class="slide-scroll">
