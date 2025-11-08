@@ -54,7 +54,7 @@ class MyCarousel extends BaseComponent {
           box-shadow: 0 4px 6px rgba(0,0,0,0.3);
         }
         .card-content {
-          background: rgba(0,0,0,0.5);
+          background: rgba(0, 0, 0, 0.5);
           padding: 5px 10px;
           border-radius: 5px;
         }
